@@ -8,7 +8,7 @@ on:
       - main
     paths:
       - 'durak-local-club-3.0-github-fix.zip'
-      - '.github/workflows/build-apk.yml'
+      - 'Durak /.github/workflows/build-apk.yml'
 
 permissions:
   contents: read
