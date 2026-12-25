@@ -7,7 +7,7 @@ on:
     branches:
       - main
     paths:
-      - 'durak-game.zip'
+      - 'durak-local-club-3.0-github-fix.zip'
       - '.github/workflows/build-apk.yml'
 
 permissions:
