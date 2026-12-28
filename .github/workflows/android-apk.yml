@@ -27,6 +27,7 @@ jobs:
           }
 
       - name: Extract project archive
+        id: extract
         run: |
           mkdir extracted-project
           unzip -q durak-local-club-android-local-host.zip -d extracted-project
