@@ -60,7 +60,7 @@ jobs:
       - name: Build web app and prepare embedded Node.js files
         working-directory: ${{ steps.extract.outputs.project_dir }}
         run: |
-          npm run build
+          npx vite build --target esnext
           node scripts/copy-nodejs.js
 
       - name: Prepare Android project
